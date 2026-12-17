@@ -3,7 +3,12 @@ name: Atualizar painel
 on:
   schedule:
     - cron: "0 6 * * 1" # toda segunda, 6h UTC (3h em Brasília)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      coletar:
+        description: "Coletar Obrasgov e CGU antes de gerar (demora horas). Desmarque para só regerar e publicar."
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -28,6 +33,7 @@ jobs:
       - run: pip install requests
 
       - name: Coletar Obrasgov
+        if: github.event_name != 'workflow_dispatch' || inputs.coletar
         run: |
           if ! python scripts/coletar_obrasgov_ba.py; then
             echo "Obrasgov falhou; mantendo a coleta anterior"
@@ -35,6 +41,7 @@ jobs:
           fi
 
       - name: Coletar convênios da CGU
+        if: github.event_name != 'workflow_dispatch' || inputs.coletar
         env:
           CGU_CHAVE: ${{ secrets.CGU_CHAVE }}
         run: |
