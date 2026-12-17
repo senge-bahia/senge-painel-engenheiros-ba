@@ -2,6 +2,8 @@
 
 Painel com o quadro, a remuneração, as obras e a capacidade fiscal dos 417 municípios, incluindo saneamento e empresas públicas. Uma página única, publicada pelo GitHub Pages e incorporada no Google Sites.
 
+Autoria: Adinailson Guimarães de Oliveira, diretor de comunicação do Senge Bahia (adinailson88@gmail.com).
+
 ## Como se atualiza sozinho
 
 Toda segunda-feira, às 3h de Brasília, o fluxo `Atualizar painel` (`.github/workflows/atualizar.yml`) faz o seguinte:
