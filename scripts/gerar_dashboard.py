@@ -108,6 +108,12 @@ def main():
     if "/*DADOS*/" not in modelo:
         raise SystemExit("placeholder /*DADOS*/ nao encontrado no modelo")
     html = modelo.replace("/*DADOS*/null", texto)
+    import base64
+    def _b64(nome, mime):
+        return "data:" + mime + ";base64," + base64.b64encode((Path(__file__).parent / "assets" / nome).read_bytes()).decode()
+    html = html.replace("/*LOGO_BRANCA*/", _b64("logo_branca_420.png", "image/png"))
+    html = html.replace("/*LOGO_AZUL*/", _b64("logo_azul_420.png", "image/png"))
+    html = html.replace("/*FAVICON*/", _b64("favicon_senge.webp", "image/webp"))
     saida = RAIZ / "saida" / "dashboard_417_municipios.html"
     saida.write_text(html, encoding="utf-8")
     copia = RAIZ / "saida" / "_apoio_investigacao" / "dashboard_site_atualizado.html"
