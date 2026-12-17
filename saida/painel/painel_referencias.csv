@@ -1,0 +1,15 @@
+﻿referencia;valor;fonte_ou_nota
+Mediana de salário de admissão de engenheiro no setor privado, BA, 2025 (Novo Caged);10302;"Base dos Dados br_me_caged.microdados_movimentacao; 2.707 admissões; quartis R$ 6.214 e R$ 12.903; jornada mediana 44h"
+Mediana de salário de admissão de engenheiro no setor privado, BA, 2024 (Novo Caged);10500;"2.640 admissões; quartis R$ 5.500 e R$ 12.631"
+Mediana de salário de admissão de engenheiro no setor privado, BA, 2023 (Novo Caged);7920;"2.219 admissões; quartis R$ 4.200 e R$ 11.220"
+Mediana de salário de admissão de engenheiro no setor privado, BA, 2026 parcial (Novo Caged);10302;"794 admissões até o último mês publicado; quartis R$ 4.611 e R$ 13.601"
+Salário mínimo 2025;1518;Decreto federal
+Salário mínimo 2026;1621;Decreto federal
+Piso Lei 4.950-A, 6h, 2025;9108;6 SM
+Piso Lei 4.950-A, 8h, 2025;12903;8,5 SM
+Piso Lei 4.950-A, 6h, 2026;9726;6 SM
+Piso Lei 4.950-A, 8h, 2026;13778.5;8,5 SM
+Base STF, 6h;7272;"ADPFs 53, 149 e 171; SM de fev/2022 = R$ 1.212"
+Base STF, 8h;10302;ADPFs 53, 149 e 171
+Fator 13,33;13.33;12 salários + 13º + 1/3 de férias
+Encargos patronais;;Não incluídos: parâmetro a definir pela diretoria

@@ -15,6 +15,11 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'Open Sans',Aria
 .q{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;background:transparent;color:var(--azul);font:700 11px/1 Arial,sans-serif;cursor:pointer;padding:0;margin-left:6px;vertical-align:middle;flex:none}
 .q:hover,.q:focus-visible{background:var(--verm);border-color:var(--verm);color:#fff;outline:none}
 .top .q{color:#fff}
+.pl{margin-left:auto;display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--azul);font:600 12.5px/1 inherit;padding:8px 12px;border-radius:6px;text-decoration:none;border:1px solid #fff}
+.pl:hover,.pl:focus-visible{background:var(--verm);border-color:var(--verm);color:#fff;outline:none}
+.top .pl+.q{margin-left:0}
+footer .pl{margin-left:12px;background:transparent;color:var(--azul);border:1px solid var(--azul)}
+footer .pl:hover{color:#fff}
 .bar{background:#fff;border-bottom:1px solid var(--line);padding:10px 24px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;z-index:20}
 @media(min-width:900px){.bar{position:sticky;top:0}thead tr.fl th{top:31px}}
 .bar .lbl{font-size:11px;font-weight:700;color:var(--azul);text-transform:uppercase;letter-spacing:.04em}
@@ -107,6 +112,7 @@ footer{padding:0 24px 30px;font-size:12px;color:var(--mut);display:flex;align-it
 <body>
 <div class="top">
   <h1>Engenheiros nas prefeituras da Bahia</h1><button class="q" data-h="sobre" title="Sobre este painel">?</button>
+  <a class="pl noprint" href="https://docs.google.com/spreadsheets/d/1IDah8uzF1oI8RG7w5IxDrlnK1K7HzZUFS2gIuSVU3Tk/view" target="_blank" rel="noopener">Abrir a planilha completa</a><button class="q" data-h="planilha" title="Sobre a planilha completa">?</button>
   <div class="sub">Quadro, remuneração, obras e capacidade fiscal dos 417 municípios · Senge Bahia</div>
 </div>
 <div class="bar" id="bar"></div>
@@ -121,7 +127,7 @@ footer{padding:0 24px 30px;font-size:12px;color:var(--mut);display:flex;align-it
   <section class="sec" id="t-san"></section>
   <section class="sec" id="t-fic"></section>
 </main>
-<footer><span id="atu">Fontes públicas.</span> <button class="q" data-h="fontes" title="Fontes e metodologia">?</button></footer>
+<footer><span id="atu">Fontes públicas.</span> <button class="q" data-h="fontes" title="Fontes e metodologia">?</button><a class="pl noprint" href="https://docs.google.com/spreadsheets/d/1IDah8uzF1oI8RG7w5IxDrlnK1K7HzZUFS2gIuSVU3Tk/view" target="_blank" rel="noopener">Abrir a planilha completa</a></footer>
 <div class="mod" id="mod"><div class="bx"><button class="x" aria-label="Fechar">×</button><div id="modc"></div></div></div>
 
 <script>
@@ -179,6 +185,7 @@ function fRem(){const ids=new Set(fMun().map(m=>m.cod_ibge));return R.filter(r=>
 /* ---------- ajuda em janela ---------- */
 const H={
 sobre:['Sobre este painel',`<p>Reúne dados públicos sobre os engenheiros que trabalham nas prefeituras baianas: quantos são, que tipo de vínculo têm, quanto recebem e que obras e verbas passam pelas mãos desses municípios.</p><p>O objetivo é dar ao sindicato um retrato único dos 417 municípios para orientar a atuação pelos profissionais de engenharia da Bahia, de todas as modalidades: civil, ambiental, elétrica, mecânica, segurança do trabalho, agronômica, florestal e outras.</p><p>Um traço significa que o dado não foi levantado ou não existe na fonte. Nunca é um zero confirmado.</p>`],
+planilha:['Planilha completa (modo leitura)',`<p>É a base de dados que alimenta este painel, em uma planilha do Google aberta só para leitura. Qualquer pessoa com o link pode consultar, filtrar e copiar os dados, mas não alterar.</p><ul><li><b>Municípios:</b> uma linha por município, com quadro, remuneração, obras, convênios e saneamento.</li><li><b>Quadro por vínculo e Remuneração:</b> uma linha por município, modalidade e categoria de vínculo.</li><li><b>Obras federais, Saneamento e Empresas públicas:</b> os registros detalhados de cada fonte.</li><li><b>Série 2021-2025 e Referências:</b> evolução anual, pisos e medianas usados.</li></ul><p>A aba Leia-me explica as fontes e os cuidados na leitura. A planilha é atualizada por importação, então pode estar uma versão atrás do painel. A data de atualização está no Leia-me.</p>`],
 fontes:['Fontes e metodologia',`<ul><li><b>Quadro de engenheiros:</b> RAIS 2025 (Ministério do Trabalho, via Base dos Dados), vínculos ativos em 31/12 na administração municipal direta e em autarquias e fundações, famílias de ocupação de engenharia da CBO 2002, sem arquitetos nem tecnólogos. Onde há portal da transparência, lei ou edital consultado (Salvador e Itabuna), ele prevalece sobre a RAIS na categoria que cobre.</li><li><b>Série 2021 a 2025:</b> mesma RAIS, ano a ano.</li><li><b>Salário de mercado:</b> Novo Caged (admissões de engenheiros na Bahia).</li><li><b>Pisos:</b> Lei 4.950-A/1966 (6 salários mínimos para 6 horas; 8,5 para 8 horas) e base fixada pelo STF.</li><li><b>Obras e finanças:</b> Siconfi/Tesouro Nacional (DCA 2021 a 2025 e RGF), PNCP, Transferegov, Obrasgov.br e convênios da CGU.</li><li><b>Saneamento:</b> SNIS 2022, prestadores de abrangência local.</li><li><b>Empresas públicas e economia mista:</b> RAIS 2025, naturezas jurídicas 2011 e 2038, mesmas famílias de engenharia.</li><li><b>Territórios de identidade:</b> classificação do Governo da Bahia, conforme divulgada pelo DIEESE.</li></ul><p>Limitação: a RAIS só enxerga quem tem vínculo formal declarado pelo município. Prestadores terceirizados e municípios que não declararam aparecem sem engenheiro.</p>`],
 filtros:['Filtros do painel',`<p>Os filtros do topo valem para todas as abas. Em cada lista é possível marcar várias opções. Sem nenhuma marcada, vale tudo.</p><p>Abaixo dos títulos das tabelas há uma lista de escolha por coluna, que refina só aquela tabela. O botão Baixar CSV exporta o que está na tela.</p>`],
 modalidade:['Modalidade',`<p>Agrupa as ocupações da CBO em famílias da engenharia. Um município entra no filtro se tiver pelo menos um vínculo daquela modalidade.</p><p>Em Salvador, o cargo concursado de analista de infraestrutura e obras não identifica a especialidade na fonte pública, por isso aparece como grupo próprio.</p>`],

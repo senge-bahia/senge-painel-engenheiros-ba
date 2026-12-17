@@ -1,0 +1,104 @@
+﻿cod_ibge;municipio;territorio;porte;populacao;prestador;sigla;tipo_prestador;servico;empregados;despesa_pessoal_rs;despesa_por_empregado_rs;investimento_rs;atendimento_agua_pct;coleta_esgoto_pct;tratamento_esgoto_pct;perdas_agua_pct;receita_operacional_rs;engenheiros_efetivos_celetistas_municipio;ano_ref
+2900108;Abaíra;Chapada Diamantina;até 20 mil;7366;Prefeitura Municipal de Abaira;PMA;Prefeitura (administração direta);Agua e Esgoto;15;270000;18000;;99.85;88.89;0;37.93;0;0;2022
+2900355;Adustina;Semiárido Nordeste II;até 20 mil;14470;Prefeitura Municipal de Adustina;PMA;Prefeitura (administração direta);Esgotos;1;30000;30000;;;;0;;0;0;2022
+2900504;Érico Cardoso;Bacia do Paramirim;até 20 mil;10932;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua;7;224798;32114;0;73.44;;;45.83;498200;0;2022
+2900603;Aiquara;Médio Rio de Contas;até 20 mil;4627;Prefeitura Municipal de Aiquara;PMA;Prefeitura (administração direta);Esgotos;1;37906;37906;;;;0;;0;0;2022
+2900702;Alagoinhas;Litoral Norte e Agreste Baiano;100 a 500 mil;161682;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;168;16064498;95622;1326734;97.26;38.85;69.48;70.99;41382582;10;2022
+2901601;Antas;Semiárido Nordeste II;até 20 mil;14915;Prefeitura Municipal de Antas;PMA;Prefeitura (administração direta);Esgotos;2;32000;16000;;;;0;;0;0;2022
+2901700;Antônio Cardoso;Portal do Sertão;até 20 mil;11494;Prefeitura Municipal de Antonio Cardoso;PMAC;Prefeitura (administração direta);Esgotos;108;1878340;17392;;;;0;;2200;0;2022
+2902104;Araci;Sisal;50 a 100 mil;50282;Prefeitura Municipal de Araci;PMA;Prefeitura (administração direta);Esgotos;1;10000;10000;;;;0;;0;2;2022
+2902302;Aratuípe;Baixo Sul;até 20 mil;9003;Prefeitura Municipal de Aratuipe;PMA;Prefeitura (administração direta);Esgotos;12;100428;8369;;;;0;;0;0;2022
+2902658;Banzaê;Semiárido Nordeste II;até 20 mil;12270;Prefeitura Municipal de Banzae;PMB;Prefeitura (administração direta);Esgotos;1;25562;25562;;;;0;;0;0;2022
+2902708;Barra;Velho Chico;50 a 100 mil;53745;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;35;1165722;33306;1219296;78.29;90;100;29.82;4511011;2;2022
+2902807;Barra da Estiva;Chapada Diamantina;20 a 50 mil;27890;Prefeitura Municipal de Barra da Estiva;PMBE;Prefeitura (administração direta);Agua e Esgoto;9;126720;14080;;71.85;98.87;0;46.74;0;0;2022
+2903102;Barra do Rocha;Médio Rio de Contas;até 20 mil;5878;Prefeitura Municipal de Barra do Rocha;PMBR;Prefeitura (administração direta);Esgotos;10;180000;18000;;;;0;;0;0;2022
+2903805;Boa Vista do Tupim;Piemonte do Paraguaçu;até 20 mil;17221;Prefeitura Municipal de Boa Vista do Tupim;PMBVT;Prefeitura (administração direta);Esgotos;5;78780;15756;;;;0;;0;0;2022
+2903904;Bom Jesus da Lapa;Velho Chico;50 a 100 mil;68869;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;69;4922537;71341;371501;100;35.87;68.9;23.63;13185382;3;2022
+2904100;Boquira;Bacia do Paramirim;até 20 mil;19723;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua;12;238593;19883;110000;21.6;;;88.03;708211;0;2022
+2904308;Brejões;Vale do Jiquiriçá;até 20 mil;13195;Prefeitura Municipal de Brejoes;PMB;Prefeitura (administração direta);Esgotos;7;127000;18143;;;;0;;0;1;2022
+2904506;Brotas de Macaúbas;Velho Chico;até 20 mil;12190;Prefeitura Municipal de Brotas de Macaubas;PMBM;Prefeitura (administração direta);Esgotos;3;46485;15495;;;;0;;0;0;2022
+2904753;Buritirama;Bacia do Rio Grande;20 a 50 mil;20230;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua;22;504930;22951;20000;51.05;;;22.6;2053293;2;2022
+2904803;Caatiba;Médio Sudoeste da Bahia;até 20 mil;6041;Prefeitura Municipal de Caatiba;PMC;Prefeitura (administração direta);Esgotos;10;458166;45817;;;;0;;850000;0;2022
+2905008;Caculé;Sertão Produtivo;20 a 50 mil;23336;Prefeitura Municipal de Cacule;PMC;Prefeitura (administração direta);Esgotos;2;50000;25000;;;;20.69;;2000;0;2022
+2906808;Cansanção;Sisal;20 a 50 mil;39878;Prefeitura Municipal de Cansancao;PMC;Prefeitura (administração direta);Esgotos;9;86400;9600;;;;0;;0;0;2022
+2906824;Canudos;Sertão do São Francisco;até 20 mil;16722;Prefeitura Municipal de Canudos;PMC;Prefeitura (administração direta);Esgotos;2;37680;18840;;;;0;;0;1;2022
+2907103;Carinhanha;Velho Chico;20 a 50 mil;30498;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;20;1298051;64903;8956;100;28.76;100;11.19;4542903;2;2022
+2907202;Casa Nova;Sertão do São Francisco;50 a 100 mil;76416;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;70;3387928;48399;0;90.45;58.82;0;92.73;4755153;4;2022
+2907509;Catu;Litoral Norte e Agreste Baiano;50 a 100 mil;50068;Prefeitura Municipal de Catu;PMC;Prefeitura (administração direta);Esgotos;1;30000;30000;;;;0;;0;0;2022
+2907509;Catu;Litoral Norte e Agreste Baiano;50 a 100 mil;50068;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua;81;3985198;49200;280468;99.52;;;62.45;10491770;0;2022
+2907806;Cícero Dantas;Semiárido Nordeste II;20 a 50 mil;32314;Prefeitura Municipal de Cicero Dantas;PMCD;Prefeitura (administração direta);Esgotos;4;72496;18124;;;;0;;0;1;2022
+2909208;Coronel João Sá;Semiárido Nordeste II;até 20 mil;17602;Prefeitura Municipal de Coronel Joao Sa;PMCJS;Prefeitura (administração direta);Esgotos;12;1148131;95678;;;;0;;0;0;2022
+2909307;Correntina;Bacia do Rio Corrente;20 a 50 mil;34347;Prefeitura Municipal de Correntina;PMC;Prefeitura (administração direta);Esgotos;7;89000;12714;;;;0;;0;1;2022
+2909307;Correntina;Bacia do Rio Corrente;20 a 50 mil;34347;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua;25;2220755;88830;45167;81.87;;;1.95;4546498;1;2022
+2909901;Curaçá;Sertão do São Francisco;20 a 50 mil;36220;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;53;1986418;37480;144520;88.13;100;75.16;75.24;3571030;0;2022
+2910107;Dom Basílio;Sertão Produtivo;até 20 mil;12348;Servico Autonomo de Agua e Esgotos;SAAE;Autarquia (SAAE e similares);Agua;16;466933;29183;0;77.63;;;22.99;1258443;1;2022
+2910750;Fátima;Semiárido Nordeste II;até 20 mil;18489;Prefeitura Municipal de Fatima;PMF;Prefeitura (administração direta);Esgotos;6;94040;15673;;;;0;;0;0;2022
+2910776;Feira da Mata;Velho Chico;até 20 mil;5838;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua;5;84403;16881;0;99.77;;;21.87;398262;0;2022
+2911253;Gavião;Bacia do Jacuípe;até 20 mil;4485;Prefeitura Municipal de Gaviao;pmg;Prefeitura (administração direta);Esgotos;1;40000;40000;;;;0;;0;0;2022
+2911857;Heliópolis;Semiárido Nordeste II;até 20 mil;13040;Prefeitura Municipal de Heliopolis;PMH;Prefeitura (administração direta);Esgotos;2;32000;16000;;;;0;;0;0;2022
+2911907;Iaçu;Piemonte do Paraguaçu;20 a 50 mil;25299;Prefeitura Municipal de Iacu;PMI;Prefeitura (administração direta);Esgotos;15;250000;16667;;;;0;;0;0;2022
+2912103;Ibicaraí;Litoral Sul;20 a 50 mil;22067;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua;10;1106772;110677;3179;97.16;;;4.62;2911804;0;2022
+2912202;Ibicoara;Chapada Diamantina;20 a 50 mil;21952;Prefeitura Municipal de Ibicoara;PMI;Prefeitura (administração direta);Esgotos;8;116594;14574;;;;0;;0;4;2022
+2912301;Ibicuí;Médio Sudoeste da Bahia;até 20 mil;14236;Prefeitura Municipal de Ibicui;PMI;Prefeitura (administração direta);Esgotos;14;758166;54155;;;;0;;1758000;0;2022
+2912707;Ibirapitanga;Baixo Sul;20 a 50 mil;27029;Prefeitura Municipal de Ibirapitanga;PMI;Prefeitura (administração direta);Esgotos;32;520000;16250;;;;0;;16500;0;2022
+2913408;Igaporã;Velho Chico;até 20 mil;16088;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;1;22416;22416;284831;82.47;61.98;92.57;23.24;1893312;0;2022
+2913705;Inhambupe;Litoral Norte e Agreste Baiano;20 a 50 mil;35384;Prefeitura Municipal de Inhambupe;PMI;Prefeitura (administração direta);Esgotos;4;132000;33000;;;;0;;195000;0;2022
+2914505;Irará;Portal do Sertão;20 a 50 mil;29630;Prefeitura Municipal de Irara;PMI;Prefeitura (administração direta);Agua;27;467606;17319;;21.79;;;0;0;0;2022
+2914802;Itabuna;Litoral Sul;100 a 500 mil;196041;Empresa Municipal de Agua e Saneamento Ambiental S/A;EMASA;Sociedade de economia mista;Agua e Esgoto;359;23709560;66043;6709544;98.13;87.79;34.08;2.24;59199261;17;2022
+2914901;Itacaré;Litoral Sul;20 a 50 mil;29641;Prefeitura Municipal de Itacare;PMI;Prefeitura (administração direta);Agua;3;66000;22000;;18.17;;;3.04;0;1;2022
+2915106;Itagi;Médio Rio de Contas;até 20 mil;14737;Prefeitura Municipal de Itagi;PMI;Prefeitura (administração direta);Esgotos;1;20000;20000;;;;0;;45800;0;2022
+2915502;Itajuípe;Litoral Sul;até 20 mil;19138;Servico Autonomo de Agua e Esgoto de Itajuipe;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;39;1317178;33774;268673;100;83.7;0;35.6;3125004;1;2022
+2916005;Itanhém;Extremo Sul;até 20 mil;18172;Prefeitura Municipal de Itanhem;PMI;Prefeitura (administração direta);Esgotos;5;160210;32042;;;;0;;12000;0;2022
+2916401;Itapetinga;Médio Sudoeste da Bahia;50 a 100 mil;68714;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;125;5591785;44734;112836;100;91.11;16.54;46.25;10920667;0;2022
+2916500;Itapicuru;Litoral Norte e Agreste Baiano;20 a 50 mil;33311;Prefeitura Municipal de Itapicuru;PMI;Prefeitura (administração direta);Esgotos;131;2175397;16606;;;;12.8;;45251;0;2022
+2916906;Itiruçu;Vale do Jiquiriçá;até 20 mil;11165;Prefeitura Municipal de Itirucu;PMI;Prefeitura (administração direta);Esgotos;3;60321;20107;;;;0;;0;0;2022
+2917102;Itororó;Médio Sudoeste da Bahia;até 20 mil;16920;Servicos Autonomos de Agua e Esgotos;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;23;2512643;109245;0;96.92;60.95;0;0;3921921;0;2022
+2917201;Ituaçu;Sertão Produtivo;até 20 mil;18519;Prefeitura Municipal de Ituacu;PMI;Prefeitura (administração direta);Esgotos;1;39000;39000;;;;0;;0;0;2022
+2917359;Jaborandi;Bacia do Rio Corrente;até 20 mil;9598;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;8;528587;66073;7200;33.85;9.18;100;26.64;1747143;0;2022
+2918100;Jeremoabo;Semiárido Nordeste II;20 a 50 mil;39573;Prefeitura Municipal de Jeremoabo;PMJ;Prefeitura (administração direta);Esgotos;6;93744;15624;;;;0;;0;1;2022
+2918407;Juazeiro;Sertão do São Francisco;100 a 500 mil;257616;Servico Autonomo de Agua e Esgoto de Juazeiro;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;514;16727875;32545;2139436;89.3;64.3;82.25;41.46;41123261;10;2022
+2918555;Jussari;Litoral Sul;até 20 mil;6378;Prefeitura Municipal de Jussari;PMJ;Prefeitura (administração direta);Agua;13;441125;33933;;84.04;;;50;705014;0;2022
+2918704;Lafaiete Coutinho;Vale do Jiquiriçá;até 20 mil;4235;Prefeitura Municipal de Lafaiete Coutinho;PMLC;Prefeitura (administração direta);Esgotos;1;33600;33600;;;;0;;0;2;2022
+2918902;Lajedão;Extremo Sul;até 20 mil;4002;Prefeitura Municipal de Lajedao;PML;Prefeitura (administração direta);Esgotos;2;31560;15780;;;;0;;0;1;2022
+2919108;Lamarão;Sisal;até 20 mil;9302;Prefeitura Municipal de Lamarao;PML;Prefeitura (administração direta);Esgotos;1;90000;90000;;;;0;;40000;0;2022
+2919702;Macarani;Médio Sudoeste da Bahia;20 a 50 mil;22924;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;22;986954;44862;112080;88.8;49.48;0;0;2457479;2;2022
+2919801;Macaúbas;Bacia do Paramirim;20 a 50 mil;43587;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;44;2982314;67780;106029;90;37.56;0;36.72;5530274;0;2022
+2919900;Macururé;Itaparica;até 20 mil;7417;Prefeitura Municipal de Macurure;PMM;Prefeitura (administração direta);Agua;3;51830;17277;;62.82;;;66.67;0;0;2022
+2919959;Maetinga;Sudoeste Baiano;até 20 mil;7224;Prefeitura Municipal de Maetinga;PMM;Prefeitura (administração direta);Esgotos;1;9000;9000;;;;0;;40000;0;2022
+2920007;Maiquinique;Médio Sudoeste da Bahia;até 20 mil;9007;Prefeitura Municipal de Maiquinique;PMM;Prefeitura (administração direta);Esgotos;10;87000;8700;;;;0;;50000;0;2022
+2920106;Mairi;Bacia do Jacuípe;até 20 mil;18102;Prefeitura Municipal de Mairi;PMM;Prefeitura (administração direta);Esgotos;40;324000;8100;;;;0;;300000;0;2022
+2921450;Mirante;Sudoeste Baiano;até 20 mil;10529;Prefeitura Municipal de Mirante;PMM;Prefeitura (administração direta);Esgotos;1;18560;18560;;;;0;;19000;0;2022
+2921906;Mucugê;Chapada Diamantina;até 20 mil;12768;Prefeitura Municipal de Mucuge;PMM;Prefeitura (administração direta);Agua e Esgoto;20;700000;35000;;100;55.82;100;3.83;0;0;2022
+2922102;Mundo Novo;Piemonte do Paraguaçu;até 20 mil;16997;Prefeitura Municipal de Mundo Novo;PMMN;Prefeitura (administração direta);Esgotos;10;175000;17500;;;;0;;300000;1;2022
+2922706;Nova Canaã;Médio Sudoeste da Bahia;até 20 mil;13910;Prefeitura Municipal de Nova Canaa;PMNC;Prefeitura (administração direta);Esgotos;35;755978;21599;;;;8.47;;1176485;0;2022
+2922755;Nova Ibiá;Médio Rio de Contas;até 20 mil;6691;Prefeitura Municipal de Nova Ibia;PMNI;Prefeitura (administração direta);Esgotos;;0;;;;;0;;0;1;2022
+2923035;Novo Horizonte;Chapada Diamantina;até 20 mil;11605;Prefeitura Municipal de Novo Horizonte;PMNH;Prefeitura (administração direta);Agua;10;185100;18510;;77.73;;;12.12;0;0;2022
+2923050;Novo Triunfo;Semiárido Nordeste II;até 20 mil;10935;Prefeitura Municipal de Novo Triunfo;PMNT;Prefeitura (administração direta);Esgotos;6;96135;16022;;;;0;;0;0;2022
+2923209;Oliveira dos Brejinhos;Velho Chico;20 a 50 mil;21315;Sistema Autonomo de Agua e Esgotos;SAAE;Autarquia (SAAE e similares);Agua;4;98932;24733;10000;32.59;;;50;348000;1;2022
+2923902;Pau Brasil;Litoral Sul;até 20 mil;9494;Prefeitura Municipal de Pau Brasil;PMPB;Prefeitura (administração direta);Esgotos;2;0;;;;;0;;0;0;2022
+2924108;Pedrão;Litoral Norte e Agreste Baiano;até 20 mil;6392;Prefeitura Municipal de Pedrao;PMP;Prefeitura (administração direta);Esgotos;1;25382;25382;;;;0;;0;0;2022
+2924306;Piatã;Chapada Diamantina;20 a 50 mil;21010;Prefeitura Municipal de Piata;PMP;Prefeitura (administração direta);Agua e Esgoto;32;951467;29733;;100;1.97;0;66.41;0;0;2022
+2924652;Pintadas;Bacia do Jacuípe;até 20 mil;10651;Prefeitura Municipal de Pintadas;PMP;Prefeitura (administração direta);Esgotos;2;54434;27217;;;;100;;0;0;2022
+2924678;Piraí do Norte;Baixo Sul;até 20 mil;11527;Prefeitura Municipal de Pirai do Norte;PMPN;Prefeitura (administração direta);Esgotos;;438931;;;;;0;;0;1;2022
+2925808;Queimadas;Sisal;20 a 50 mil;27490;Prefeitura Municipal de Queimadas;PMQ;Prefeitura (administração direta);Esgotos;3;50000;16667;;;;0;;0;0;2022
+2926004;Remanso;Sertão do São Francisco;20 a 50 mil;42957;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;57;1528691;26819;0;57.75;80;33.33;11.95;3542672;2;2022
+2926657;Ribeirão do Largo;Sudoeste Baiano;até 20 mil;10021;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Esgotos;24;500166;20840;76970;;;0;;814930;0;2022
+2927101;Rodelas;Itaparica;até 20 mil;10959;Prefeitura Municipal de Rodelas;PMR;Prefeitura (administração direta);Agua e Esgoto;12;200356;16696;;94.1;100;27.6;50;0;0;2022
+2928000;Santaluz;Sisal;20 a 50 mil;40196;Prefeitura Municipal de Santa Luz;PMS;Prefeitura (administração direta);Esgotos;17;408000;24000;;;;0;;0;0;2022
+2928109;Santa Maria da Vitória;Bacia do Rio Corrente;20 a 50 mil;40486;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;30;2548726;84958;21360;98.44;12.97;76.28;15.48;9173898;2;2022
+2928406;Santa Rita de Cássia;Bacia do Rio Grande;20 a 50 mil;28932;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;22;1227894;55813;192319;58.23;7.66;0;65.33;3387412;2;2022
+2928505;Santa Terezinha;Piemonte do Paraguaçu;até 20 mil;10914;Prefeitura Municipal de Santa Teresinha;PMST;Prefeitura (administração direta);Esgotos;1;18000;18000;;;;0;;0;0;2022
+2929057;São Félix do Coribe;Bacia do Rio Corrente;até 20 mil;15816;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua;16;1526711;95419;206433;100;;;11.98;3456076;0;2022
+2930006;Sebastião Laranjeiras;Sertão Produtivo;até 20 mil;9556;Prefeitura Municipal de Sebastiao Laranjeiras;PMSL;Prefeitura (administração direta);Agua;14;212468;15176;;96.15;;;12.9;0;0;2022
+2930105;Senhor do Bonfim;Piemonte Norte do Itapicuru;50 a 100 mil;78193;Prefeitura Municipal de Senhor do Bonfim;PMSB;Prefeitura (administração direta);Esgotos;15;391000;26067;;;;0;;0;8;2022
+2930154;Serra do Ramalho;Velho Chico;20 a 50 mil;36517;Aguas Serra do Ramalho Saneamento SPE LTDA;ASR;Empresa privada (concessão);Agua;51;1842665;36131;80654;93.51;;;21.12;6669867;2;2022
+2930204;Sento Sé;Sertão do São Francisco;20 a 50 mil;40310;Prefeitura Municipal de Sento Se;PMSS;Prefeitura (administração direta);Agua e Esgoto;71;2302614;32431;;39.31;29;0;47.26;4236742;3;2022
+2930774;Sobradinho;Sertão do São Francisco;20 a 50 mil;27222;Empresa Municipal de Servicos de Agua e Esgoto;EMSAE;Empresa pública;Agua e Esgoto;65;1850649;28472;0;88.51;72.39;0;6.04;3761367;1;2022
+2930907;Tabocas do Brejo Velho;Bacia do Rio Corrente;até 20 mil;12367;Prefeitura Municipal de Tabocas do Brejo Velho;PMTBV;Prefeitura (administração direta);Agua;4;120000;30000;;60.11;;;10;0;2;2022
+2931004;Tanhaçu;Sertão Produtivo;20 a 50 mil;21828;Prefeitura Municipal de Tanhacu;PMT;Prefeitura (administração direta);Esgotos;2;33852;16926;;;;0;;0;0;2022
+2931202;Taperoá;Baixo Sul;até 20 mil;18542;Servico Autonomo de Agua e Esgotos;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;16;1388802;86800;19151;60.66;77.52;0;10.32;2733069;0;2022
+2931301;Tapiramutá;Piemonte do Paraguaçu;até 20 mil;16200;Prefeitura Municipal de Tapiramuta;PMT;Prefeitura (administração direta);Esgotos;2;27200;13600;;;;0;;0;0;2022
+2931509;Teofilândia;Sisal;20 a 50 mil;21824;Prefeitura Municipal de Teofilandia;PMT;Prefeitura (administração direta);Esgotos;2;41540;20770;;;;0;;0;0;2022
+2932606;Urandi;Sertão Produtivo;até 20 mil;15759;Prefeitura Municipal de Urandi;PMU;Prefeitura (administração direta);Agua e Esgoto;18;1786364;99242;;100;34.67;0;14.29;0;0;2022
+2932903;Valença;Baixo Sul;50 a 100 mil;90075;Servico Autonomo de Agua e Esgoto;SAAE;Autarquia (SAAE e similares);Agua e Esgoto;184;14174100;77033;384326;84;80;0;55.7;24314220;1;2022
+2933604;Xique-Xique;Irecê;20 a 50 mil;47056;AGUAS DE XIQUE XIQUE SANEAMENTO SPE LTDA;AXXS;Empresa privada (concessão);Agua e Esgoto;43;1010491;23500;372486;83.79;9.63;0;74.56;4801620;2;2022
