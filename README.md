@@ -1,6 +1,6 @@
-# Painel dos engenheiros nas prefeituras da Bahia (Senge Bahia)
+# Engenheiros no serviço público da Bahia (Senge Bahia)
 
-Painel com o quadro, a remuneração, as obras e a capacidade fiscal dos 417 municípios. Uma página única, publicada pelo GitHub Pages e incorporada no Google Sites.
+Painel com o quadro, a remuneração, as obras e a capacidade fiscal dos 417 municípios, incluindo saneamento e empresas públicas. Uma página única, publicada pelo GitHub Pages e incorporada no Google Sites.
 
 ## Como se atualiza sozinho
 
@@ -23,7 +23,6 @@ Se uma coleta falhar, o fluxo mantém a anterior e o painel continua no ar. Se a
 | `saida/base_municipal.csv`, `siconfi_dca_obras_5anos.csv` | Siconfi (RGF, DCA), PNCP, Transferegov | Quando saírem novos RGF ou DCA |
 | `saida/quadro_engenheiros.csv` | Portais de transparência, leis e editais (Salvador, Itabuna) | Quando houver novo levantamento |
 | `saida/painel/territorios_identidade_ba.csv` | Governo da Bahia, via DIEESE | Raramente |
-| `saida/parametros.csv` | Diretoria do Senge | Quando definir os parâmetros |
 
 Regras da RAIS usadas nos arquivos `fonte_rais*`: vínculos ativos em 31/12, administração direta municipal (naturezas 1031 e 1244) e autarquias e fundações (1120 e 1155), famílias de ocupação 2140, 2142 a 2149 e 2221 da CBO, sem tecnólogos nem arquitetos. Categorias: efetivo (tipos 30 e 31), celetista (10, 15, 20, 25), comissionado (35, 80), temporário ou contrato (50, 60, 65, 70, 75, 90, 95, 96, 97).
 
@@ -42,4 +41,4 @@ python scripts/montar_painel.py
 python scripts/gerar_dashboard.py
 ```
 
-O painel sai em `saida/dashboard_417_municipios.html`.
+O painel sai em `saida/dashboard_417_municipios.html`. Os logos do Senge ficam em `scripts/assets/` e são embutidos na página pelo `gerar_dashboard.py`.
