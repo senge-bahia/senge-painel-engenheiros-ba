@@ -99,6 +99,14 @@ def fmt(v, casas=2):
     return str(v)
 
 
+# Cargos cujo salario-base atual nao foi levantado, mas cujo vencimento inicial oficial e conhecido.
+# Usado so para classificar frente ao piso, nunca para calcular custo.
+VENCIMENTO_EDITAL = {
+    ("2927408", "Analista de infraestrutura e obras (cargo genérico)"):
+        (3370.28, "vencimento inicial do Edital 003/2019 (R$ 3.370,28); valor atual a levantar"),
+}
+
+
 def piso(horas, ano, stf=False):
     sm = SM_STF if stf else SM[ano]
     if horas <= 36:
@@ -235,8 +243,13 @@ def main():
         med_p = med_porte.get((ano, porte[c]))
         comparado = base if base is not None else total
         tipo_comp = "salário-base" if base is not None else ("remuneração total RAIS" if total is not None else "")
+        edital = VENCIMENTO_EDITAL.get((c, v["modalidade"])) if comparado is None else None
         if v["cat"] in ("M", "T"):
             classe, custo, custo_tipo = "Não se aplica (vínculo precário)", None, ""
+        elif edital:
+            tipo_comp = edital[1]
+            classe = "Abaixo do piso (vencimento do edital)" if edital[0] < pg else "Indeterminada (salário-base não levantado)"
+            custo, custo_tipo = None, "depende do salário-base"
         elif comparado is None:
             classe, custo, custo_tipo = "Sem remuneração informada", None, ""
         else:
@@ -251,9 +264,11 @@ def main():
             else:
                 classe = ("Indeterminada (salário-base não levantado)" if total >= pg
                           else "Abaixo do piso (remuneração total)")
-            if comparado < pg:
-                custo = round((pg - comparado) * v["n"] * FATOR_13_33, 2)
-                custo_tipo = "salário-base" if base is not None else "mínimo estimado (remuneração total)"
+            # o custo so se calcula sobre o salario-base: a remuneracao total inclui gratificacoes
+            if base is None:
+                custo, custo_tipo = None, "depende do salário-base"
+            elif base < pg:
+                custo, custo_tipo = round((pg - base) * v["n"] * FATOR_13_33, 2), "salário-base"
             else:
                 custo, custo_tipo = 0.0, ""
         rem_linhas.append({
@@ -379,8 +394,10 @@ def main():
             situ = ("RAIS não entregue ou incompleta" if total == 0 and inc else
                     "Nenhum identificado" if total == 0 else "Só precários" if efet == 0 else "Com efetivo ou celetista")
             rcl, dtp, margem = fis.get((ano, c), (None, None, None))
-            custos = [l["custo_anual_sem_encargos_rs"] for l in rem_por_ma.get((ano, c), []) if l["custo_anual_sem_encargos_rs"]]
-            custo = round(sum(custos), 2) if custos else (0.0 if rem_por_ma.get((ano, c)) else None)
+            # custo do municipio so quando todo o quadro estavel tem salario-base levantado
+            efc = [l for l in rem_por_ma.get((ano, c), []) if l["categoria"] in (CAT["E"], CAT["C"])]
+            custos = [l["custo_anual_sem_encargos_rs"] for l in efc]
+            custo = round(sum(custos), 2) if efc and all(x is not None for x in custos) else None
             conc, valor = pncp_de(ano, c)
             pref = [p for p in pref_proj(c) if sobrepoe(p.get("dt_inicial_prevista"), p.get("dt_final_prevista"), ano)]
             cg = cgu_resumo(c, lambda r: sobrepoe(r.get("inicio_vigencia"), r.get("fim_vigencia"), ano)) if cgu_ok else (None, None, None)
