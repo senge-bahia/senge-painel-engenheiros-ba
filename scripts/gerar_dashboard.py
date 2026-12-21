@@ -79,10 +79,7 @@ def mapa():
 
 def cgu_completo():
     f = P / "cgu_convenios_ba_feitos.txt"
-    if f.exists() and len({l.strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip()}) >= 417:
-        return True
-    c = P / "cgu_convenios_ba.csv"  # coleta guardada no repositorio: completa se cobre os 417 municipios
-    return c.exists() and len({r[0] for r in ler("cgu_convenios_ba.csv")[1:] if r}) >= 417
+    return f.exists() and len({l.strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip()}) >= 417
 
 
 def main():
