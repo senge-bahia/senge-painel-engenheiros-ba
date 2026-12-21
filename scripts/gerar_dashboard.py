@@ -79,30 +79,39 @@ def mapa():
 
 def cgu_completo():
     f = P / "cgu_convenios_ba_feitos.txt"
-    return f.exists() and len({l.strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip()}) >= 417
+    if f.exists() and len({l.strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip()}) >= 417:
+        return True
+    c = P / "cgu_convenios_ba.csv"  # coleta guardada no repositorio: completa se cobre os 417 municipios
+    return c.exists() and len({r[0] for r in ler("cgu_convenios_ba.csv")[1:] if r}) >= 417
 
 
 def main():
     cgu_ok = cgu_completo()
-    mun = tabela("painel_municipios.csv")
-    if not cgu_ok:
-        manter = [i for i, c in enumerate(mun["cols"]) if not c.startswith("cgu_")]
-        mun = {"cols": [mun["cols"][i] for i in manter], "rows": [[r[i] for i in manter] for r in mun["rows"]]}
+    mun = tabela("painel_municipios.csv", ["cod_ibge", "municipio", "territorio", "porte", "populacao", "saneamento_tipo",
+                                           "saneamento_prestador", "saneamento_empregados", "saneamento_despesa_pessoal",
+                                           "saneamento_investimento"])
+    ma = tabela("painel_municipios_ano.csv")
+    sem = {"modalidades"} | (set() if cgu_ok else {c for c in ma["cols"] if c.startswith("cgu_")})
+    manter = [i for i, c in enumerate(ma["cols"]) if c not in sem]
+    ma = {"cols": [ma["cols"][i] for i in manter], "rows": [[r[i] for i in manter] for r in ma["rows"]]}
+    sr = tabela("painel_serie_rais.csv")
     rem = tabela("painel_remuneracao.csv", [
-        "cod_ibge", "modalidade", "categoria", "orgao", "vinculos", "jornada_horas", "jornada_assumida_40h",
+        "ano", "cod_ibge", "modalidade", "categoria", "orgao", "vinculos", "jornada_horas", "jornada_assumida_40h",
         "salario_base_rs", "remuneracao_total_rais_rs", "base_da_comparacao", "ano_referencia", "piso_lei_4950a_rs",
         "base_stf_rs", "mediana_outros_nivel_superior_rs", "mediana_engenheiros_mesmo_porte_rs", "classificacao",
         "custo_anual_sem_encargos_rs", "custo_tipo", "fonte"])
     obras = tabela("painel_obras_federais.csv",
-                   ["cod_ibge", "id_projeto", "nome", "situacao", "valor_previsto_rs", "executor", "repassador", "dt_final_prevista", "motivo_informado"],
+                   ["cod_ibge", "id_projeto", "nome", "situacao", "valor_previsto_rs", "executor", "repassador", "dt_inicial_prevista",
+                    "dt_final_prevista", "motivo_informado"],
                    filtro=lambda r: r["situacao"].lower().startswith(("paralis", "inacab", "cancel")),
                    aparar={"nome": 130, "executor": 60, "repassador": 60, "motivo_informado": 160})
     serie = tabela("painel_serie.csv")
     ref = tabela("painel_referencias.csv")
     san = tabela("painel_saneamento.csv")
     emp = tabela("painel_empresas_publicas.csv")
-    dados = {"mun": mun, "rem": rem, "obras": obras, "serie": serie, "ref": ref, "san": san, "emp": emp, "mapa": mapa(),
-             "meta": {"gerado_em": date.today().isoformat(), "cgu_completo": cgu_ok, "ano_rais": 2025}}
+    dados = {"mun": mun, "ma": ma, "sr": sr, "rem": rem, "obras": obras, "serie": serie, "ref": ref, "san": san, "emp": emp,
+             "mapa": mapa(), "meta": {"gerado_em": date.today().isoformat(), "cgu_completo": cgu_ok,
+                                      "ano_rais": max(r[0] for r in ma["rows"])}}
     texto = json.dumps(dados, ensure_ascii=False, separators=(",", ":"))
     modelo = (RAIZ / "scripts" / "dashboard_template.html").read_text(encoding="utf-8")
     if "/*DADOS*/" not in modelo:
