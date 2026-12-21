@@ -387,7 +387,7 @@ def main():
             ma_linhas.append({
                 "ano": ano, "cod_ibge": c, "efetivos": n["E"], "celetistas": n["C"], "comissionados": n["M"], "temporarios": n["T"],
                 "total_engenheiros": total, "situacao_quadro": situ, "rais_declaracao": "incompleta" if inc else "",
-                "modalidades": "; ".join(sorted({v["modalidade"] for v in vs if "formação não confirmada" not in v["modalidade"]})),
+                "modalidades": ", ".join(sorted({v["modalidade"] for v in vs if "formação não confirmada" not in v["modalidade"]})),
                 "rem_mediana_efetivos_rais": mediana_ponderada([(v["rem_total"], v["n"]) for v in vs if v["cat"] == "E"]),
                 "rem_mediana_precarios_rais": mediana_ponderada([(v["rem_total"], v["n"]) for v in vs if v["cat"] in ("M", "T")]),
                 "outros_nivel_superior_mediana": outros.get((ano, c), (None, None))[1],
@@ -411,7 +411,7 @@ def main():
         efet = a["efetivos"] + a["celetistas"]
         total = a["total_engenheiros"]
         vs = por_ma.get((ANO_ATUAL, c), [])
-        modal = a["modalidades"].split("; ") if a["modalidades"] else []
+        modal = a["modalidades"].split(", ") if a["modalidades"] else []
         fontes = sorted({("Portal/lei/edital" if v["portal"] else f"RAIS {ANO_ATUAL}") for v in vs})
         anos_obras = [dca[(y, c)] for y in ANOS if (y, c) in dca]
         media5 = sum(anos_obras) / len(anos_obras) if anos_obras else None
@@ -424,7 +424,7 @@ def main():
             "temporarios": a["temporarios"], "total_engenheiros": total,
             "pct_precario": round((a["comissionados"] + a["temporarios"]) / total * 100, 1) if total else None,
             "situacao_quadro": a["situacao_quadro"], "efetivos_por_10mil_hab": round(efet / pop[c] * 10000, 2) if pop[c] else None,
-            "modalidades": a["modalidades"], "n_modalidades": len(modal), "fonte_quadro": " + ".join(fontes),
+            "modalidades": "; ".join(modal), "n_modalidades": len(modal), "fonte_quadro": " + ".join(fontes),
             "rem_mediana_efetivos_rais": a["rem_mediana_efetivos_rais"], "rem_mediana_precarios_rais": a["rem_mediana_precarios_rais"],
             "outros_nivel_superior_mediana": a["outros_nivel_superior_mediana"], "outros_nivel_superior_n": a["outros_nivel_superior_n"],
             "rcl": rcl, "dtp_pct_rcl": a["dtp_pct_rcl"], "faixa_lrf": a["faixa_lrf"], "margem_ate_prudencial": margem,
