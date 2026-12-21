@@ -101,10 +101,22 @@ def fmt(v, casas=2):
 
 # Cargos cujo salario-base atual nao foi levantado, mas cujo vencimento inicial oficial e conhecido.
 # Usado so para classificar frente ao piso, nunca para calcular custo.
+# IPCA (IBGE, tabela 1737, numero-indice): dez/2019 = 5320,25; nov/2026 = 7734,33.
+IPCA_DEZ2019, IPCA_ULT, IPCA_ULT_MES = 5320.25, 7734.33, "nov/2026"
 VENCIMENTO_EDITAL = {
     ("2927408", "Analista de infraestrutura e obras (cargo genérico)"):
         (3370.28, "vencimento inicial do Edital 003/2019 (R$ 3.370,28); valor atual a levantar"),
 }
+# Ano-base dos salarios levantados em portal, folha ou edital (por municipio e categoria)
+ANO_BASE_PORTAL = {
+    ("2914802", None): "2026 (folha de outubro, portal de Itabuna)",
+    ("2919207", None): "2026 (folha de janeiro, portal de Lauro de Freitas)",
+    ("2927408", "T"): "2025 (edital do REDA, janeiro de 2025)",
+}
+
+
+def ano_base_portal(cod, cat):
+    return ANO_BASE_PORTAL.get((cod, cat)) or ANO_BASE_PORTAL.get((cod, None)) or "2026 (levantamento de portal)"
 
 
 def piso(horas, ano, stf=False):
@@ -244,6 +256,16 @@ def main():
         comparado = base if base is not None else total
         tipo_comp = "salário-base" if base is not None else ("remuneração total RAIS" if total is not None else "")
         edital = VENCIMENTO_EDITAL.get((c, v["modalidade"])) if comparado is None else None
+        if edital:
+            corr = edital[0] * IPCA_ULT / IPCA_DEZ2019
+            br = lambda x: f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+            ano_base = f"2019 (vencimento inicial do edital, R$ {br(edital[0])}; corrigido pelo IPCA até {IPCA_ULT_MES}: R$ {br(corr)})"
+        elif v["portal"] and comparado is not None:
+            ano_base = ano_base_portal(c, v["cat"])
+        elif total is not None:
+            ano_base = f"{ano} (média do ano, RAIS)"
+        else:
+            ano_base = ""
         if v["cat"] in ("M", "T"):
             classe, custo, custo_tipo = "Não se aplica (vínculo precário)", None, ""
         elif edital:
@@ -276,6 +298,7 @@ def main():
             "modalidade": v["modalidade"], "categoria": CAT[v["cat"]], "orgao": v["orgao"], "vinculos": v["n"],
             "jornada_horas": horas, "jornada_assumida_40h": "sim" if assumida else "",
             "salario_base_rs": base, "remuneracao_total_rais_rs": total, "base_da_comparacao": tipo_comp,
+            "ano_base_valor": ano_base,
             "ano_referencia": v["ano_ref"], "piso_lei_4950a_rs": pg, "base_stf_rs": ps,
             "mediana_outros_nivel_superior_rs": med_out, "mediana_engenheiros_mesmo_porte_rs": med_p,
             "classificacao": classe, "custo_anual_sem_encargos_rs": custo, "custo_tipo": custo_tipo,

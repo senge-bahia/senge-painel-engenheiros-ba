@@ -94,7 +94,7 @@ def main():
     sr = tabela("painel_serie_rais.csv")
     rem = tabela("painel_remuneracao.csv", [
         "ano", "cod_ibge", "modalidade", "categoria", "orgao", "vinculos", "jornada_horas", "jornada_assumida_40h",
-        "salario_base_rs", "remuneracao_total_rais_rs", "base_da_comparacao", "ano_referencia", "piso_lei_4950a_rs",
+        "salario_base_rs", "remuneracao_total_rais_rs", "base_da_comparacao", "ano_base_valor", "ano_referencia", "piso_lei_4950a_rs",
         "base_stf_rs", "mediana_outros_nivel_superior_rs", "mediana_engenheiros_mesmo_porte_rs", "classificacao",
         "custo_anual_sem_encargos_rs", "custo_tipo", "fonte"])
     obras = tabela("painel_obras_federais.csv",
